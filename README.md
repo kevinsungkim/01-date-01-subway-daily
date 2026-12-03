@@ -1,4 +1,4 @@
-# subway_daily | DATE PART 1: 기본 날짜 기준 만들기
+# subway_daily|DATE PART 1: 기본 날짜 기준 만들기
 
 ## 프로젝트 개요
 
@@ -207,15 +207,15 @@ python src/preprocess_subway_daily_date.py \
 ## 파일 구조
 
 ```text
-.
-├─ data/
-│  └─ sample/
-│     ├─ raw_subway_daily_sample.csv
-│     └─ processed_subway_daily_sample.csv
-├─ src/
-│  └─ preprocess_subway_daily_date.py
-├─ README.md
-└─ requirements.txt
+01-date-01-subway-daily/
+├── README.md
+├── requirements.txt
+├── src/
+│   └── preprocess_subway_daily_date.py
+└── data/
+    └── sample/
+        ├── raw_subway_daily_sample.csv
+        └── processed_subway_daily_sample.csv
 ```
 
 * `raw_subway_daily_sample.csv`: 2026년 4월 홍대입구역 3개 노선, 90행의 실제 미니 샘플
